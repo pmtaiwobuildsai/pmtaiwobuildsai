@@ -1,37 +1,37 @@
 # Hi, I'm Taiwo 👋
 
-**I turn complex data and technology into products people can actually use.**
+**I turn complex data and technology into products that solve real problems.**
 
-I'm a product leader with 20+ years of experience across software, data, analytics, and product strategy. I've spent much of my career building the platforms behind better decisions and better customer experiences.
+I'm a product leader with experience spanning software development, data platforms, analytics, and product strategy.
 
-These days, I'm especially interested in what happens when **deep data expertise meets practical AI**—and in building things, not just talking about them.
+Much of my career has been about making complex technology genuinely useful—connecting customer problems, technical possibilities, and business outcomes.
 
-## What I work on
+I bring the perspective of both a product leader and someone who enjoys getting hands-on with the technology.
 
-- **Data as a product** — making data easier to discover, trust, access, and use.
-- **Platforms at scale** — translating complex technical capabilities into products that work for real customers.
-- **Product strategy & leadership** — connecting customer problems, technical possibilities, and measurable outcomes.
-- **AI-powered experiences** — exploring agents, retrieval-augmented generation (RAG), and automation to solve useful problems.
+## What I bring to the table
 
-## A bit about me
+- **Data Platforms & Products** — Building capabilities that make data easier to discover, trust, access, and use.
+- **Product Strategy & Leadership** — Turning opportunities into product visions, actionable roadmaps, and products that deliver measurable value.
+- **Technical Fluency** — Experience spanning software development, data engineering, real-time data, and modern data architectures.
+- **AI-Enabled Products** — Exploring how AI, agents, and automation can unlock new capabilities and better experiences.
 
-- I'm a **Senior Product Manager at Expedia Group**, where I lead enterprise Data Change Management—helping teams understand and navigate changes to the data they depend on.
-- Previously at **Realtor.com**, I worked on enterprise data-platform initiatives spanning data mesh, data discovery, real-time data, and curated data products.
-- I've worked across industries including travel, real estate, healthcare, and financial services, with experience that spans hands-on technical work and product leadership.
+My professional journey includes building and leading data-centric product initiatives at **Expedia Group**, **Realtor.com**, and other organizations across travel, real estate, healthcare, and financial services.
 
-I believe the best platform products make complicated things feel simple—and the best product leaders can move comfortably between the big picture and the technical details.
+## What I'm exploring & building
 
-## Lately, I've been exploring
+I'm particularly interested in the intersection of **product thinking, data, and AI**.
 
-- AI agents and assistants that do genuinely useful work
-- RAG and ways to make knowledge more accessible
-- AI-first approaches to product discovery, workflows, and decision-making
-- Small experiments that turn an interesting idea into something tangible
+Lately, that means exploring:
 
-This GitHub is where I'm starting to **build, learn, and share more of that work in the open**.
+- AI agents and assistants that solve practical problems
+- RAG and more useful ways to interact with knowledge
+- AI-enabled workflows and intelligent automation
+- Rapid prototyping and turning ideas into tangible products
+
+I'm using this GitHub to experiment, build, learn, and share what I discover along the way.
 
 ## Let's connect
 
-If you're building at the intersection of **AI, data, and product**, I'd enjoy comparing notes.
+If you're building something interesting at the intersection of **products, data, and AI**, I'd enjoy connecting.
 
-[**Connect with me on LinkedIn ↗**](https://www.linkedin.com/in/taiwoajibola/)
+[**Find me on LinkedIn ↗**](https://www.linkedin.com/in/taiwoajibola/)
